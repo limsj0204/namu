@@ -4,44 +4,44 @@
 {{{#!style
 .wrapper > tbody > tr > td { border: none !important; overflow: hidden; }
 .yangdoki { width: 100%; border-collapse: separate; border-spacing: 0 .3rem; border: none; font-size: 14px; box-sizing: border-box; }
-.yangdoki > tbody > tr > td { border: solid 2px #9BF0B9; }
-.yangdoki > tbody > tr > td:first-child { width: 30%; background: #9BF0B9; color: #000; border-radius: 1rem 0 0 1rem; border-right: none; font-weight: bold; text-align: center; }
+.yangdoki > tbody > tr > td { border: solid 2px #90E2E0; }
+.yangdoki > tbody > tr > td:first-child { width: 30%; background: #90E2E0; color: #000; border-radius: 1rem 0 0 1rem; border-right: none; font-weight: bold; text-align: center; }
 .yangdoki > tbody > tr > td:last-child { background: #fff; border-radius: 0 1rem 1rem 0; border-left: none; padding-left: 10px; }
-.yangdoki > tbody > tr > td[colspan="2"] { border-radius: 1rem !important; border: 2px solid #9BF0B9; color: #000; font-weight: normal; }
+.yangdoki > tbody > tr > td[colspan="2"] { border-radius: 1rem !important; border: 2px solid #90E2E0; color: #000; font-weight: normal; }
 @theseed-dark-mode {
-.yangdoki > tbody > tr > td { border: solid 2px #9BF0B9; }
-.yangdoki > tbody > tr > td:first-child { background: #9BF0B9; border-right: none; }
+.yangdoki > tbody > tr > td { border: solid 2px #90E2E0; }
+.yangdoki > tbody > tr > td:first-child { background: #90E2E0; border-right: none; }
 .yangdoki > tbody > tr > td:last-child { background: #1c1d1f; border-left: none; }
-.yangdoki > tbody > tr > td[colspan="2"] { color: #fff; border: 2px solid #9BF0B9; }
+.yangdoki > tbody > tr > td[colspan="2"] { color: #fff; border: 2px solid #90E2E0; }
 }
 }}}
 ##프로필
-{{{#!wiki style="margin-bottom: 10px; max-width: 400px; float: right; border: 2px solid #9BF0B9; border-radius: 10px; background-color: #fff" dark-style="background-color:#1c1d1f"
-{{{#!wiki style="text-align:center; margin-top:0px; padding:6px;  border-radius: 6px 6px 0 0; background-image: linear-gradient(to right,#B4F0C3 55%, #B2EBF4 100%); color: #000"
-'''{{{+3 양도끼}}}'''[br]'''Yang_doki'''
+{{{#!wiki style="margin-bottom: 10px; max-width: 400px; float: right; border: 2px solid #90E2E0; border-radius: 10px; background-color: #fff" dark-style="background-color:#1c1d1f"
+{{{#!wiki style="text-align:center; margin-top:0px; padding:6px;  border-radius: 6px 6px 0 0; background-image: linear-gradient(to right,#90E2E0 55%, #D9F7F6 100%)"
+'''{{{#212529,#212529 {{{+3 양도끼}}}[br]Yang_doki}}}'''
 }}}{{{#!wiki style="text-align:center"
-[[파일:뉴뉴뉴양도끼.png|width=100%]]
-}}}{{{#!wiki style="height: 2px; margin: 5px 0 -10px 0; background: linear-gradient(90deg, transparent, #9BF0B9 30%, #9BF0B9 50%, #9BF0B9 70%, transparent)"
+[[파일:양도끼_2026_프로필.png|width=100%]]
+}}}{{{#!wiki style="height: 2px; margin: 5px 0 -10px 0; background: linear-gradient(90deg, transparent, #90E2E0 30%, #90E2E0 50%, #90E2E0 70%, transparent)"
 }}}
-||<tableclass=wrapper><tablewidth=100%><tablealign=right><tablebgcolor=transparent><color=#B4F0C3> '''{{{+2 PROFILE}}}''' ||
+||<tableclass=wrapper><tablewidth=100%><tablealign=right><tablebgcolor=transparent><color=#90E2E0> '''{{{+2 PROFILE}}}''' ||
 ||<nopad>{{{#!wiki style="margin: -10px 1rem"
 ||<tableclass=yangdoki><tablewidth=100%><tablebgcolor=transparent><tablebordercolor=transparent><width=30%> 성별 ||[[여성]]||
-|| 나이 ||222살||
+|| 나이 ||비공개||
 || 생일 ||2월 2일||
 || 국적 ||[include(틀:국기, 국명=대한민국)][* 국적이 따로없는 외계인이나, 한국 인터넷에 접속해 방송을 하고 있어 한국 국적을 사용하기로 하였다.]||
-|| 종족 ||[[외계인]]||
-|| MBTI ||[[INTJ]][* 원래 ISTJ였지만 2025년 3월 30일 진행한 MBTI 테스트에서 59% 내향형, 54% 직관형, 64% 사고형, 60% 계획형, 71% 민감형이 나오며 INTJ로 바뀌었다.]||
+|| 직업 ||우주함장||
+|| MBTI ||[[ESTP]][* ISTJ → 2025년 INTJ → 2026년 ESTP]||
 || 소속사 ||[[블루점프]] {{{-2 (2026.06.28. ~ )}}}
 ----
 {{{-2 {{{#!folding [ 이전 소속사 펼치기 · 접기 ]
-[[패러블 엔터테인먼트|패러블]] {{{-2 (2023.05.03. ~ 2026.05.02.)}}}}}}}}} ||
-|| 소속 동아리 ||단코한끼[* [[단츄]], [[코렛트]], [[한결]], 양도끼] ||
+[[패러블]] {{{-2 (2023.05.03. ~ 2026.05.02.)}}}}}}}}} ||
+|| 소속 동아리 ||단코한끼[* [[단츄]], [[코렛트]], [[한결(인터넷 방송인)|한결]], 양도끼] ||
 || 첫 방송일 ||[[2022년]] [[10월 15일]][br]{{{-2 (데뷔일로부터 '''[dday(2022-10-14)]일, [age(2022-10-14)]주년)'''}}} ||
 || 주 콘텐츠 ||소통, 종합 게임, 노래, VRchat||
-|| 상징색 ||{{{#!wiki style="display: inline; padding: 3px 4px; border-radius: 20px; background: #B4F0C3; font-size: 14px"
-{{{#000 '''매직민트'''}}}}}}[* #B4F0C3]||
+|| 상징색 ||{{{#!wiki style="display: inline; font-size: 14px"
+{{{#90E2E0 '''민트'''}}}{{{#FCA5C4 '''핑크'''}}}}}}[* #90E2E0, #FCA5C4]||
 || 팬덤명 ||함박이||}}}||
-||<color=#B4F0C3> '''{{{+1 관련 링크}}}''' ||
+||<color=#90E2E0> '''{{{+1 관련 링크}}}''' ||
 ||<nopad>{{{#!wiki style="margin: -10px 1rem"
 ||<tableclass=yangdoki><tablewidth=100%><tablebgcolor=transparent><tablebordercolor=transparent><width=30%> 플랫폼 ||[[https://ch.sooplive.co.kr/yangdoki|[[파일:SOOP 아이콘.svg|width=20]]]]^^'''생방'''^^ [br] [[https://www.youtube.com/@%EC%96%91%EB%8F%84%EB%81%BC|[[파일:유튜브 아이콘.svg|width=20]]]]^^'''메인'''^^ | [[https://www.youtube.com/@양도끼얏호|[[파일:유튜브 아이콘.svg|width=20]]]]^^'''서브'''^^ | [[https://www.youtube.com/@YangDoki|[[파일:유튜브 아이콘.svg|width=20]]]]^^'''노래'''^^ | [[https://www.youtube.com/@YangDoki_VOD|[[파일:유튜브 아이콘.svg|width=20]]]]^^'''舊다시보기'''^^||
 || SNS ||[include(틀:X(SNS) 로고, 링크=YangDoki, 크기=20)] | [[https://www.instagram.com/yangdoki/|[[파일:인스타그램 아이콘.svg|width=20]]]]||
@@ -49,21 +49,21 @@
 ||<-2> {{{#!folding [ 플랫폼 현황 ]
 {{{#!wiki style="margin: -5px -1px -11px"
 ||<-2><tablewidth=100%><tablebgcolor=#fff,#1c1d1f>{{{#2d5acc,#4574ed '''SOOP'''}}} '''양도끼''' ||
-||<width=30%> 애청자 ||4.2만 명 ||
+||<width=30%> 애청자 ||4.4만 명 ||
 ||<-2>{{{#f00,#FF3838 '''유튜브'''}}} '''양도끼''' ||
 || 구독자 ||4.1만 명 ||
-||<-2> {{{-2 기준: 2026년 10월 12일}}} ||}}}}}} ||}}} ||}}}
+||<-2> {{{-2 기준: 2026년 11월 25일}}} ||}}}}}} ||}}} ||}}}
 
 
 [목차]
 [clearfix]
 == 개요 ==
-{{{#!wiki style="width: 100%; max-width: 400px; margin: 5px -5px 0px 0px; padding: 0px; border: 2px #ccc dashed; border-left: 5px solid #B4F0C3"
+{{{#!wiki style="width: 100%; max-width: 400px; margin: 5px -5px 0px 0px; padding: 0px; border: 2px #ccc dashed; border-left: 5px solid #90E2E0"
 ||<tablewidth=100%><width=20%><tablebgcolor=#ffffff,#1c1d1f><tablebordercolor=#ffffff,#1c1d1f>'''세상만사 느긋한 우주함장 양도끼의 지구 적응기'''
 ----
 유튜브 채널
 ||}}}
-{{{#!wiki style="width: 100%; max-width: 400px; margin: 5px -5px 0px 0px; padding: 0px; border: 2px #ccc dashed; border-left: 5px solid #B4F0C3"
+{{{#!wiki style="width: 100%; max-width: 400px; margin: 5px -5px 0px 0px; padding: 0px; border: 2px #ccc dashed; border-left: 5px solid #90E2E0"
 ||<tablewidth=100%><width=20%><tablebgcolor=#ffffff,#1c1d1f><tablebordercolor=#ffffff,#1c1d1f>'''조금 느리고 가끔 시끄러운 우주함장'''
 ----
 SOOP 방송국
@@ -75,7 +75,7 @@ SOOP 방송국
 여담으로 우주에서 단 한 번도 이겨본 적이 없다고 한다. --라는 설정--[* 영화 '아바타' 느낌으로 생각하면 된다고 한다.]
 == 방송 ==
 === 방송 규칙 ===
-{{{#!wiki style="width: 100%; max-width: 400px; margin: 5px -5px 0px 0px; padding: 0px; border: 2px #ccc dashed; border-left: 5px solid #B4F0C3"
+{{{#!wiki style="width: 100%; max-width: 400px; margin: 5px -5px 0px 0px; padding: 0px; border: 2px #ccc dashed; border-left: 5px solid #90E2E0"
 ||<tablewidth=100%><width=20%><tablebgcolor=#ffffff,#1c1d1f><tablebordercolor=#ffffff,#1c1d1f>🚨 생방송 규칙 🚨
 ----
 ⑴ 함장님 소외시키지 않기❗
@@ -98,20 +98,20 @@ SOOP 방송국
 
 === 방송 역사 ===
 {{{#!wiki style="margin: 0 -10px -5px,; word-break: keep-all"
-||<-2><tablealign=center><table bordercolor=#b4f0c3,#b4f0c3><tablebgcolor=#ffffff,#1c1d1f><rowbgcolor=#b4f0c3,#b4f0c3><rowcolor=#000,#000> '''주요 방송 연혁''' ||
+||<-2><tablealign=center><table bordercolor=#90E2E0,#90E2E0><tablebgcolor=#ffffff,#1c1d1f><rowbgcolor=#90E2E0,#90E2E0><rowcolor=#000,#000> '''주요 방송 연혁''' ||
 ||<width=120> '''날짜''' || '''상세 내용''' ||
-|| 2015. 04. 08. || [[https://www.youtube.com/@yangdoki|양도끼]] 유튜브 개설 [* 노래 관련만 올리는 양도끼 뮤직 채널로 전환하였다.] ||
+|| 2015. 04. 08. || 양도끼 유튜브 개설 [* 노래 관련만 올리는 양도끼 뮤직채널로 전환하였다.] ||
 || 2022. 10. 15. || 트위치 첫 방송일 ||
-|| 2022. 12. 12. || [[https://youtube.com/@YangDoki_VOD|양돆함장]] 유튜브 가동 [* 새로 본채널이 신설되어 현재는 운영 중이지 않다.] ||
-|| 2023. 03. 24. || [[https://cafe.naver.com/yangdoki|AXE호]] 팬카페 개설 ||
+|| 2022. 12. 12. || 양돆함장 유튜브 가동 [* 새로 메인채널이 신설되어 현재는 운영하지 않는다.] ||
+|| 2023. 03. 24. || AXE호 팬카페 개설 ||
 || 2023. 08. 01. || 트위치 팔로워 10,000명 달성 ||
 || 2023. 10. 15. || 1주년 방송 기념 VR 미니콘서트 ||
-|| 2023. 12. 17. || [[https://ch.sooplive.co.kr/yangdoki|아프리카TV]] 첫 방송일 ||
+|| 2023. 12. 17. || 아프리카TV 첫 방송일 ||
 || 2024. 02. 03. || 트위치 굿바이 VR 미니콘서트 ||
-|| 2024. 03. 02. || 아프리카TV 즐찾 10,000명 달성[* 현 SOOP 애청자.] ||
-|| 2024. 08. 04. || 아프리카TV 즐찾 20,000명 달성 ||
-|| 2024. 08. 12. || [[https://www.youtube.com/@%EC%96%91%EB%8F%84%EB%81%BC|본채널]] 유튜브 구독자 10,000명 달성 ||
-|| 2024. 12. 25. || [[https://www.youtube.com/@%EC%96%91%EB%8F%84%EB%81%BC|본채널]] 유튜브 구독자 20,000명 달성 ||
+|| 2024. 03. 02. || 아프리카TV 애청자 10,000명 달성 ||
+|| 2024. 08. 04. || 아프리카TV 애청자 20,000명 달성 ||
+|| 2024. 08. 12. || 유튜브 구독자 10,000명 달성 ||
+|| 2024. 12. 25. || 유튜브 구독자 20,000명 달성 ||
 || 2024. 12. 28. || [[2024년]] [[SOOP/시상식|SOOP 스트리머 대상]] 신인상 수상 ||
 || 2025. 12. 27. || [[2025년]] [[SOOP/시상식|SOOP 스트리머 대상]] 본상 수상 ||
 || 2026. 05. 02. || [[패러블 엔터테인먼트|패러블]] 계약 종료 ||
@@ -174,7 +174,7 @@ SOOP 방송국
  * 2025. 09. 19. [[고세구]]가 주최한 [[2025 버츄얼 육상 선수권 대회]]에 지피티, [[구슬요]], 깡담비와 함께 황금쌀먹단 팀으로 참가했다. 1일차 양궁 결승 도중 활의 헤드가 파손되었지만 어떻게든 고정해서 경기를 이어가 금메달을 획득했다.[* [[https://www.gametoc.co.kr/news/articleView.html?idxno=102081|[2025 버육대 1일차] 창던지기 말왕, 황금쌀먹단 양궁 金]], 게임톡, 2025.09.20.] 팀은 종합 2위로 대회를 마쳤다.
  * 2025. 12. 03. [[샤르망]]이 기획한 RPG 마인크래프트 서버 [[맹든링]]에 [[타요(인터넷 방송인)|타요]]의 길드 '억마사냥꾼' 소속으로 참가했다.
  * 2025. 12. 27. [[2025년]] [[SOOP/시상식|SOOP 스트리머 대상]]에서 '올해의 수상 스트리머'(본상)로 선정되었다.
- * 2026. 02. 22. [[릴파 버츄얼 동계 스포츠 대회 2|릴동파2]]에서 머독의 부탁을 받아 레드윙즈의 코치로 참여했다.
+ * 2026. 02. 22. [[릴동파2]]에서 머독의 부탁을 받아 레드윙즈의 코치로 참여했다.
  * 2026. 03. 25. [[단츄]]가 주최한 오버워치 대회 '오버워치 봄은 왔다'에 2티어 선수로 참가하여 [[비챤]] 팀 소속으로 우승을 차지했다.
  * 2026. 04. 04. 치지직 스트리머 [[형독]]과 SOOP 스트리머 [[오아(인터넷 방송인)|오아]]가 공동 주최한 [[EA SPORTS F1® 25]] 플랫폼 교류전 [[RIVALS MATCH]]에 SOOP 측 선수로 참가했다.
  * 2026. 04. 19. [[천양]]이 주최한 오버워치 대회 '천옵대'에 에스카 감독의 팀 에스카 소속 돌격 포지션으로 참가했다. 패자조로 내려갔지만 다시 올라와 결승에서 미라지 팀을 4:2로 꺾고 우승했으며, 결승에서는 양도끼의 오리사가 상대의 공세를 막아내는 장면이 나오기도 했다.[* [[https://www.gametoc.co.kr/news/articleView.html?idxno=107910|에스카 팀, SOOP 천양 오버워치 대회 우승]], 게임톡, 2026.04.20.]
@@ -183,24 +183,24 @@ SOOP 방송국
  * 2026. 06. 28. [[대월향]]이 진행한 [[블루점프]] 4기 발표회에서 [[마로니(인터넷 방송인)|마로니]]와 함께 4기생으로 합류하는 것이 공개되었다.[* [[https://www.gametoc.co.kr/news/articleView.html?idxno=109573|블루점프 체급 펌핑 제대로 했다 "초대형 신입 합류"]], 게임톡, 2026.06.28.] 블루점프 1기 오디션에도 지원했을 만큼 관심이 있었다고 밝혔으며, 새 아바타를 제작 중이라 정식 데뷔는 마로니보다 늦게 진행될 예정이라고 한다.
  * 2026. 07. 03. [[고세구]]가 주최한 [[버튜버 청백 가요대전 2]]에 [[힌콕]]이 팀장을 맡은 백팀으로 참가했다. [[구슬요]], [[여르미]], 힌콕과 4인 유닛을 이루어 ATEEZ의 「WONDERLAND」 무대를 선보였다.[[https://www.youtube.com/watch?v=9nlSDtqcS-Q|#]]
  * 2026. 10. 22. 고세구가 주최한 VR 야구 대회 [[SBO]]에 [[우왁굳]]이 이끄는 와우 포에버즈의 투수로 참가했다. 팀은 결승에서 타요 스타포스에 0:3으로 패해 준우승을 차지했다.[* [[https://www.gametoc.co.kr/news/articleView.html?idxno=112473|[SBO] 타요 스타포스, 우왁굳의 ‘와우 포에버즈’ 상대로 완승]], 게임톡, 2026.10.]
- * 2026. 11. 24. [[블루점프]] 4기생으로서 정식 데뷔 방송을 진행하며 새 아바타를 공개했다.
+ * 2026. 11. 24. [[블루점프]] 4기생으로 정식 데뷔(재데뷔) 방송을 진행하며 새로운 3D 아바타를 공개했다.
 
 === 이모티콘 및 구독배지 ===
-||<tablealign=center><tablebordercolor=#B4F0C3,#B4F0C3><bgcolor=#B4F0C3,#B4F0C3><tablecolor=#000,#fff><tablebgcolor=#ffffff,#1c1d1f><width=700> '''{{{#111 SOOP 구독 배지 }}}''' ||
+||<tablealign=center><tablebordercolor=#90E2E0,#90E2E0><bgcolor=#90E2E0,#90E2E0><tablecolor=#000,#fff><tablebgcolor=#ffffff,#1c1d1f><width=700> '''{{{#111 SOOP 구독 배지 }}}''' ||
 || {{{#!wiki style="margin: 0 -10px -5px; min-height: 26px"
 {{{#!folding [ 펼치기 · 접기 ]
 {{{#!wiki style="margin: -15px -10px -15px"
 ||<nopad> [[파일:양도끼_soop구독배지.png|width=100%]] ||
 }}}}}}}}} ||
 
-||<tablealign=center><tablebordercolor=#B4F0C3,#B4F0C3><bgcolor=#B4F0C3,#B4F0C3><tablecolor=#000,#fff><tablebgcolor=#ffffff,#1c1d1f><width=700> '''{{{#111 SOOP 구독 이모티콘 }}}''' ||
+||<tablealign=center><tablebordercolor=#90E2E0,#90E2E0><bgcolor=#90E2E0,#90E2E0><tablecolor=#000,#fff><tablebgcolor=#ffffff,#1c1d1f><width=700> '''{{{#111 SOOP 구독 이모티콘 }}}''' ||
 || {{{#!wiki style="margin: 0 -10px -5px; min-height: 26px"
 {{{#!folding [ 펼치기 · 접기 ]
 {{{#!wiki style="margin: -15px -10px -15px"
 ||<nopad> [[파일:양도끼_soop구독이모티콘.png|width=100%]] ||
 }}}}}}}}} ||
 
-||<tablealign=center><tablebordercolor=#B4F0C3,#B4F0C3><bgcolor=#B4F0C3,#B4F0C3><tablecolor=#000,#fff><tablebgcolor=#ffffff,#1c1d1f><width=700> '''{{{#111 트위치 이모티콘}}}''' ||
+||<tablealign=center><tablebordercolor=#90E2E0,#90E2E0><bgcolor=#90E2E0,#90E2E0><tablecolor=#000,#fff><tablebgcolor=#ffffff,#1c1d1f><width=700> '''{{{#111 트위치 이모티콘}}}''' ||
 || {{{#!wiki style="margin: 0 -10px -5px; min-height: 26px"
 {{{#!folding [ 펼치기 · 접기 ]
 {{{#!wiki style="margin: -15px -10px -15px"
@@ -209,38 +209,40 @@ SOOP 방송국
 
 == 캐릭터 ==
 === 아바타 ===
-||<-2><table align=center><tablewidth=700><tablebordercolor=#b4f0c3,#b4f0c3><tablebgcolor=#ffffff,#1c1d1f><nopad> [[파일:2025.08 양도끼 (1).png|width=70%]] ||
-||<-2><bgcolor=#B4F0C3,#b4f0c3><color=#111111> '''2025 양도끼 캐릭터 디자인''' ||
-||<-2><nopad> [[파일:2025.08 양도끼 (2).png|width=70%]] ||
-||<-2><bgcolor=#B4F0C3,#b4f0c3><color=#111111> '''2025 양도끼 캐릭터 설정도''' ||
-||<-2><nopad> [[파일:2025.08 양도끼 (3).png|width=70%]] ||
-||<-2><bgcolor=#B4F0C3,#b4f0c3><color=#111111> '''2025 양도끼 AXE함 디자인''' ||
-||<-2><nopad> [[파일:20241014-162122-5-VSeeFace.png|width=100%]] ||
-||<-2><rowbgcolor=#B4F0C3,#b4f0c3><rowcolor=#111111> '''2025 3D 아바타''' ||
+||<-2><table align=center><tablewidth=700><tablebordercolor=#90E2E0,#90E2E0><tablebgcolor=#ffffff,#1c1d1f><nopad> [[파일:양도끼_2026_프로필.png|width=70%]] ||
+||<-2><bgcolor=#90E2E0,#90E2E0><color=#111111> '''2026 3D 아바타''' ||
 ||<^|1><height=32> {{{#!wiki style="margin: 0 -10px -5px"
-{{{#!folding [ 이전 아바타 펼치기 · 접기 ]
+{{{#!folding [ 이전 아바타 보기 · 접기 ]
 {{{#!wiki style="margin: -6px -1px -11px"
-||<-2><tablebgcolor=#ffffff,#1c1d1f><nopad> [[파일:양도끼 3D 기본 아바타.png|width=100%]] ||
-||<-2><rowbgcolor=#B4F0C3,#b4f0c3><rowcolor=#111111> '''구 3D 아바타''' ||
+||<width=50%><tablebgcolor=#ffffff,#1c1d1f><nopad> [[파일:2025.08 양도끼 (1).png|width=100%]] ||<width=50%><nopad> [[파일:2025.08 양도끼 (2).png|width=70%]] ||
+||<rowbgcolor=#90E2E0,#90E2E0><rowcolor=#111111> '''2025 캐릭터 디자인''' || '''2025 캐릭터 설정도''' ||
+||<-2><nopad> [[파일:20241014-162122-5-VSeeFace.png|width=100%]] ||
+||<-2><rowbgcolor=#90E2E0,#90E2E0><rowcolor=#111111> '''2025 3D 아바타''' ||
+||<-2><nopad> [[파일:2025.08 양도끼 (3).png|width=70%]] ||
+||<-2><rowbgcolor=#90E2E0,#90E2E0><rowcolor=#111111> '''2025 양도끼 AXE함 디자인''' ||
+||<-2><nopad> [[파일:양도끼 3D 기본 아바타.png|width=100%]] ||
+||<-2><rowbgcolor=#90E2E0,#90E2E0><rowcolor=#111111> '''구 3D 아바타''' ||
+||<-2><nopad> [[파일:양도끼_캐릭터_설정표_수정.jpg|width=100%]] ||
+||<-2><rowbgcolor=#90E2E0,#90E2E0><rowcolor=#111111> '''LIVE 2D 캐릭터 설정도''' ||
 ||<width=50%><nopad> [[파일:SD함장.png|width=100%]] ||<width=50%><nopad> [[파일:3d_함장_죽은눈2.png|width=100%]] ||
-||<rowbgcolor=#B4F0C3,#b4f0c3><rowcolor=#111111> '''SD 양돆함장(구 아바타)''' || '''구구 3D 아바타''' ||
+||<rowbgcolor=#90E2E0,#90E2E0><rowcolor=#111111> '''SD 양돆함장(구 아바타)''' || '''구구 3D 아바타''' ||
 }}}}}}}}} ||
 
-2022년 10월 15일 SD 기반의 아바타로 데뷔를 하였고, 2023년 3월 25일 재데뷔 이후에는 새 LIVE 2D 아바타를 본격적으로 사용하게 되었다.
+2022년 10월 15일 SD 기반의 아바타로 데뷔를 하였다.
+
+2023년 3월 25일 재데뷔 이후에는 LIVE 2D 아바타를 본격적으로 사용하게 되었다.
 
 최초의 3D 아바타는 2023년 1월 2~8일 방송에서 [[https://booth.pm/ja/items/3950859|플래티넘(Platinum)]]의 기본 아바타에서 텍스쳐의 컬러링만 수정해서 만들어졌다. 이후, 9호와 함께 진행했던 '''도키도키 메이드 카페''' 콘텐츠에서 양도끼의 3D 아바타가 다른 아바타와 같이 있을 때 유독 어색하다는 피드백과 함께, 9호의 적극적인 주도하에 카쯔라기, [[김치만두번영택사스가]] 등 아바타 제작자들이 제작에 참여한 3D 뉴 아바타를 2023년 10월 14일 공개하였다. 3D 아바타를 평상시에 자주 사용하지는 않지만, 풀 트래킹이나 VRChat 콘텐츠 방송을 할 때 사용한다.
 
-2024년 [[트위치 대한민국 사업 철수 사건]] 건으로 아프리카TV로 이적하였으며, 이후 LIVE 2D 아바타와 3D 아바타를 병행하여 사용하였다. [* VR콘텐츠에서 3D 아바타가 필수이기에 이를 고려한 부분이다.]
+2024년 [[트위치 대한민국 사업 철수 사건]] 건으로 아프리카TV로 이적하였으며, LIVE 2D 아바타와 3D 아바타를 병행하여 사용 중이다. [* VR콘텐츠에서 3D 아바타가 필수이기에 이를 고려한 부분이다.]
 
 2024년 아프리카TV VRC 방송 이후 유입된 시청자층이 3D 아바타를 선호하면서 LIVE 2D 아바타보다 3D아바타의 사용 빈도가 급격히 늘었다. 이후 24.03.12 방송에서 오리지널 아바타에 대해 약간의 스포일러를 해주었는데, 원래 LIVE 2D 아바타의 말괄량이 같은 면모를 베이스로 제작하고 있었으나, 시청자의 니즈와 본인이 생각하는 것에 차이가 있다는 것을 깨닫고 좀 더 차분하고 침착한 느낌으로 제작될 것이라고 한다.
 
 2024년 8월 31일 첫 오리지널 아바타를 공개했고, 이후 시청자들의 피드백과 의견을 종합하여 버축대2 주간인 10월 1일 수정된 버전의 아바타를 보여주었다.
 
+2026년 11월 24일 재데뷔 방송을 진행하며 새로운 3D 아바타를 공개하였다.
+
 자세한 부분은 [[https://ch.sooplive.co.kr/yangdoki/post/168510197|SOOP 커뮤니티에 공지된 내용]]을 참조할 것.
-
-2026년 블루점프 합류 발표 당시에는 새 아바타를 제작 중이라고 밝혔다.[* [[https://www.gametoc.co.kr/news/articleView.html?idxno=109573|블루점프 체급 펌핑 제대로 했다 "초대형 신입 합류"]], 게임톡, 2026.06.28.]
-
-2026년 11월 24일 블루점프 4기생으로 정식 데뷔하면서 새 아바타를 공개했다. 일러스트는 Nanimo가 담당했으며, 민트색 장발에 함장 모자와 흰색 망토를 두른 디자인이다. 테마 색상은 #90E2E0(민트)과 #FCA5C4(핑크)이다.[* [[https://ch.sooplive.co.kr/yangdoki/post/168510197|SOOP 커뮤니티 공지]]의 프로필(정면·측면·후면) 및 설정도.]
 
 === 별명 및 밈 ===
  * '''함박이''': 양도끼의 팬네임. 하마와 닮은 생명체로 방송에서 종종 인형처럼 들고 다닌다. 시청자들 함박웃음 지으라는 뜻에서 지었다고 한다. 기저귀를 차고 있으며 눈에서 함박 빔이 나온다. 구독티콘에선 점점 썬구리를 쓰고 시가를 피운다. --늙었더니 댄디해짐--
@@ -256,98 +258,112 @@ SOOP 방송국
  * '''켜, 켜졌다!''': [[https://www.youtube.com/watch?v=5ELdKBGDfZo|과거 유튜브 인트로 영상]]에서 내뱉는 첫 한마디로 본인은 발연기라면서 지나치게 부끄러워한다. 방송에서 전을 굽는다거나 오랜만에 방송을 켤 때 등에 사용된다.
  * '''귀씬야'''[* 본인이 직접 오피셜로 설명하였다], 기신야, 귀신야, 기씬야, 귀신냐 등등: 24.08.04 진행된 우왁굳의 콘텐츠 고멤 유치원 오디션에 양도끼의 목소리와 굉장히 유사한 참가자가 등장하여 등장한 밈, 무려 오디션에 첫 순번으로 참가하여 ''''불행을 먹는다.''''는 컨셉과 함께 탈락했는데, 그 정체를 눈치챈 함박이들이 카페에 글을 올리면서 알음알음 퍼져나가다 여러 스트리머들이 기신야의 클립을 보고 [[단츄|'행복을 먹는 해피냐']], [[임재천|'화를 먹는 화났냐']] 등으로 조리돌림하며 내용이 널리 알려지게 되었다. 처음엔 모르는 사람이라며 부인하던 양도끼도 반복되는 뇌절에 결국 인정했다. 후에 밝히길 자신인 걸 알아챌거라 생각 못 했다고. --라기엔 친해진 지 얼마 안 된 사람들도 첫 인사 한 번에 알아볼 정도로 티가 났다.--
  * '''강이령, 강도끼''': 양도끼가 2024년 [[비몽]]의 생일 축하 메시지를 보냈는데 전달 이후 과정에서 양도끼의 발음을 잘못 들은 자막 작성자의 오역 자막에서 생긴 것으로, 양도끼가 ‘복면가왕’이라 말한 것을 ‘본명 강이령’으로 받아적어서 생긴 밈.
- * '''콩도끼, 은도끼''': 왁타버스 관련 콘텐츠에 참여할 때마다 2등을 많이 해서 붙여진 별명. 특히 배틀그라운드와 [[우왁굳/콘텐츠/비게임#우왁굳의 구간단속|구간단속]]에서[* 구간단속 2의 Finish Line 부문과 구간단속 3의 [[FRAME (Press any key)|FRAME]] 부문에서 순위를 꼽으면 2등이라는 평가를 받았다.] 이러한 면모가 많이 부각되는 편.[* 다만, [[왁타버스/콘텐츠/왁타버스 체육대회]]에서 버스터콜 팀으로 참가해 우승한 적이 있어 완전 무관까지는 아니다.] 특히 2024년 3분기에는 이상하리만치 2라는 숫자에 엮이는 경우가 부쩍 늘었다.[[https://youtu.be/Vr7riIr5kcc|제2화 왁타버스 티어게임]][[https://youtu.be/K6byztTDpxM|왁타버스 좀보이드 삼국지]]
+ * '''콩도끼, 은도끼''': 왁타버스 관련 콘텐츠에 참여할 때마다 2등을 많이 해서 붙여진 별명. 특히 배틀그라운드와 [[우왁굳/콘텐츠/비게임#우왁굳의 구간단속|구간단속]]에서[* 구간단속 2의 Finish Line 부문과 구간단속 3의 [[FRAME (Press any key)|FRAME]] 부문에서 순위를 꼽으면 2등이라는 평가를 받았다.] 이러한 면모가 많이 부각되는 편.[* 다만, [[왁타버스/콘텐츠/왁타버스 체육대회]]에서 버스터콜 팀으로 참가해 우승한 적이 있어 완전 무관까지는 아니다.] 특히 2024년 3분기 이후로 이상하리만치 2라는 숫자에 엮이는 경우가 부쩍 늘고 있다.[[https://youtu.be/Vr7riIr5kcc|제2화 왁타버스 티어게임]][[https://youtu.be/K6byztTDpxM|왁타버스 좀보이드 삼국지]]
 
 == 콘텐츠 ==
 === 커버곡 ===
-||<tablewidth=700><tablealign=center><tablebordercolor=#b4f0c3,#b4f0c3><tablebgcolor=#ffffff,#1c1d1f><bgcolor=#B4F0C3,#B4F0C3><color=#111> '''데뷔 이전 커버곡''' ||
+||<tablewidth=100%><tablealign=center><tablebordercolor=#90E2E0,#90E2E0><tablebgcolor=#ffffff,#1c1d1f><bgcolor=#90E2E0,#90E2E0><color=#111> '''데뷔 이전 커버곡''' ||
 ||<-3><^|1><height=32> {{{#!wiki style="margin: 0 -10px -5px"
 {{{#!folding [ 펼치기 · 접기 ]
 {{{#!wiki style="margin: -6px -1px -11px; word-break: keep-all"
-||<tablebgcolor=#ffffff,#1c1d1f><rowbgcolor=#b4f0c3,#b4f0c3><rowcolor=#000,#000><tablewidth=100%><width=11%> '''순서''' ||<width=69.5%> '''제목''' ||<width=11.5%> '''업로드''' ||<width=8%> '''링크''' ||
-||<-4><bgcolor=#eaeaea> '''{{{#000 2016년}}}''' ||
-|| '''01''' || 【양도끼 x 애지중지】 [[피해망상휴대여자(웃음)|피해망상휴대여자]] || 1. 21. || [[https://youtu.be/nHLdu8MqZiU|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''02''' || 【양도끼 x Nerd】 [[울려퍼져라|울려퍼져라 (ヒビカセ)]] (한국어) || 2. 7. || [[https://youtu.be/ENOKfSROEcc|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''03''' || 【양도끼】 [[누덕누덕 스타카토|누덕누덕 스타카토 (ツギハギスタッカート)]] || 2. 9. || [[https://youtu.be/oMOVM0L0YSo|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''04''' || 【양도끼】 [[Stronger Than You/언더테일 패러디|Stronger Than You]] (한국어) || 2. 17. || [[https://youtu.be/BTmfu0hqMw0|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''05''' || 【양도끼】 [[Stronger Than You/언더테일 패러디|Stronger Than You (Frisk 버전)]] (한국어) || 2. 20. || [[https://youtu.be/uFbbMDGWuV0|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''06''' || 【양도끼】 [[고스트 룰|고스트 룰 (Ghost Rule)]] || 3. 9. || [[https://youtu.be/ChggYnT8UCI|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''07''' || 【양도끼 x 고결】 [[뮤직 뮤직|Music Music]] || 5. 4. || [[https://youtu.be/Ol6YyIV68FY|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''08''' || 【양도끼 x Nerd】 [[뇌내혁명 걸|뇌내혁명걸]] || 5. 13. || [[https://youtu.be/yB8QDhVSF3M|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''09''' || 【양도끼 x 베츠】 [[PLAY(AKMU)#s-4.2.3|AKMU - 인공잔디]] || 5. 25. || [[https://youtu.be/ki89lhPJhYI|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''10''' || 【양도끼】 [[나의 R|My R  (わたしのアール)]] || 6. 22. || [[https://youtu.be/WLkR1ztSmUE|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''11''' || 【팀 OBNN】 [[HoneyWorks#s-5.3|Holy Flag (ホーリーフラッグ)]]【6人】 || 7. 11. || [[https://youtu.be/jqyORg2pX_c|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''12''' || 【양도끼】 [[세계는 사랑에 빠져있어]] (한국어) || 9. 7. || [[https://youtu.be/2_OYiymlcxI|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''13''' || 【양도끼 x 위로】 [[사춘기 上#s-3.1|AKMU - RE-BYE]] || 9. 18. || [[https://youtu.be/C26jlhTfrzM|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''14''' || 【양도끼】 [[하츠네 미쿠의 소실|하츠네 미쿠의 소실 (初音ミクの消失)]] || 9. 21. || [[https://youtu.be/NJqjz7BGFzQ|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''15''' || 【양도끼 x 고결】 (feat.베츠) [[Happy Halloween]] || 10. 30. || [[https://youtu.be/eecISO3o3_A|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''16''' || 【양도끼】 [[生命線|생명선 (生命線)]] || 11. 4. || [[https://youtu.be/UNPkxWTlne4|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''17''' || 【양도끼 x 위로】 [[난조멸렬 걸|난조멸렬걸  (乱躁滅裂ガール)]] || 11. 19. || [[https://youtu.be/ckEabrDy6Fo|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''18''' || 【양도끼】 (feat.베츠) [[Sweet Devil]] || 11. 20. || [[https://youtu.be/xBQR1AlK6Xc|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''19''' || 【양도끼】 (코바토 OST) [[코바토。#s-5.1.1|내일이 오는날 (あした徕る日)]] || 12. 11. || [[https://youtu.be/7XX9e3bsivk|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-||<-4><bgcolor=#eaeaea> '''{{{#000 2017년}}}''' ||
-|| '''20''' || 【양도끼 x 페겔】 [[사춘기 上#s-3.2|AKMU - 사람들이 움직이는 게]] || 1. 6. || [[https://youtu.be/7oxI3lcCJdI|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''21''' || 【양도끼 x 유노】 [[なんでもないや|아무것도 아니야  (なんでもないや)]] || 2. 1. || [[https://youtu.be/9LPkqjW06lg|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''22''' || 【양도끼 x 코가】 (영화 '원스' OST)  Falling Slowly || 2. 9. || [[https://youtu.be/irQCd1L0Luo|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''23''' || 【양도끼】 Rabbit 🐰 || 3. 3. || [[https://youtu.be/E2Q2w5I3NPo|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''24''' || 【양도끼】 Sunset march || 6. 14. || [[https://youtu.be/2YPS1AhK91o|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''25''' || 【양도끼】 [[목소리(VOCALOID 오리지널 곡)|목소리 (声)]] || 8. 3. || [[https://youtu.be/00lDtUr7su0|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-||<-4><bgcolor=#eaeaea> '''{{{#000 2018년}}}''' ||
-|| '''26''' || 【양도끼】 [[토아(프로듀서)#s-2.1|코이아이 (こいあい)]] || 1. 27. || [[https://youtu.be/IzUJ35llJTw|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''27''' || 【양도끼】 [[사랑해줘|사랑해줘 (アイシテ)]] || 2. 15. || [[https://youtu.be/zch40hF7Hys|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''28''' || 【양도끼 x 위로】 [[오오에도 줄리아 나이트|오오에도 줄리아 나이트  (大江戸ジュリアナイト)]] || 6. 20. || [[https://youtu.be/bt9GIupy6zA|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''29''' || 【양도끼】 [[HaTa#s-2.1|어제를 잘 살지 못한 우리들은 분명히 내일도 잘 살아갈 수 없어]] || 8. 25. || [[https://youtu.be/iNLsNcfZVeo|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''30''' || 【양도끼 x 유노】 [[하트 아 라 모드|하트 아 라 모드 (ハートアラモード)]] || 10. 23. || [[https://youtu.be/-25Tgg5Q8x4|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''31''' || 【양도끼】 [[No title]] || 10. 23. || [[https://youtu.be/5bC1MTk1uxE|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-||<-4><bgcolor=#eaeaea> '''{{{#000 2019년}}}''' ||
-|| '''32''' || 【양도끼】 [[BACK-ON#s-3.1|BACK-ON / DEPARTURE]] (한국어) || 1. 10. || [[https://youtu.be/PmR-MR0GJ4s|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''33''' || 【양도끼 x 고결】 [[어서와 자파리 파크에|어서와, 자파리 파크에!]] (한국어) || 8. 4. || [[https://youtu.be/6Nv-9BZS0cE|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''34''' || 【팀 ADGY】 [[롤 플레잉 게임|롤플레잉게임 (ロールプレイングゲーム)]] 【4人】 || 9. 25. || [[https://youtu.be/abvcE-bYZpw|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''35''' || 【양도끼 x 위로】 [[SUMMER EPISODE#s-2.1|AKMU - 다이노소어 (DINOSAUR)]] || 10. 6. || [[https://youtu.be/2wHhYQ1YpZk|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-||<-4><bgcolor=#eaeaea> '''{{{#000 2020년}}}''' ||
-|| '''36''' || 【양도끼】  [[K.K.하우스|나비보벳따우]] || 2. 21. || [[https://youtu.be/VluZM5G0S4M|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''37''' || 【양도끼 x Nerd】 [[부탁해 달링|부탁해 달링 (おねがいダーリン)]] || 3. 23. || [[https://youtu.be/8K2ZfmfRXI0|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''38''' || 【팀 고양애】 [[벚꽃의 비|벚꽃의 비 (桜ノ雨)]] 【3人】 || 3. 30. || [[https://youtu.be/BebyORnNqW8|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''39''' || 【양도끼 x 누키】 [[히토시즈쿠P#s-4|소녀인형이 꾼 꿈 (少女人形の見た夢 歌ってみた)]] || 4. 4. || [[https://youtu.be/MY6qTzos9Yw|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''40''' || 【양도끼】 [[염라(달의하루)|염라]] || 4. 12. || [[https://youtu.be/I_KDYD7dq3w|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''41''' || 【양도끼】 [[밀월 Un・Deux・Trois|밀월 Un・Deux・Trois  (蜜月アン・ドゥ・トロワ)]] || 4. 18. || [[https://youtu.be/zEd9nW6oh-k|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-||<-4><bgcolor=#eaeaea> '''{{{#000 2021년}}}''' ||
-|| '''42''' || 【양도끼】 제멋대로 공주님  (我儘姫) || 9. 1. || [[https://youtu.be/UssSyeVT1h4|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''43''' || 【양도끼】 [[댄스 로봇 댄스|댄스 로봇 댄스  (ダンスロボットダンス)]] || 9. 10. || [[https://youtu.be/eG5uOM94T-8|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''44''' || 【양도끼】  [[ALIEN|이수현 - ALIEN 👽]] || 9. 20. || [[https://youtu.be/_iN6fUjFh5A|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''45''' || 【양도끼】  [[NEXT EPISODE#s-3.2|AKMU - 낙하 🍂]] || 10. 1. || [[https://youtu.be/oajlrBCsmoY|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''46''' || 【양도끼 x 위로】  [[HAPPENING|AKMU - HAPPENING]] || 10. 10. || [[https://youtu.be/eQX9daZ6ViY|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''47''' || 【양도끼】  [[Pink bitch club|PINK BITCH CLUB 💔]] || 10. 22. || [[https://youtu.be/n8gL-bUK8Tk|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''48''' || 【양도끼 x 개쉬웡】  [[심해소녀|심해소녀  (深海少女)]] || 11. 11. || [[https://youtu.be/5fizz8vlE3w|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''49''' || 【양도끼】  [[시네마(프로젝트 세카이 컬러풀 스테이지! feat.하츠네 미쿠)|시네마   (シネマ)]] || 11. 20. || [[https://youtu.be/k7yLYPVJNqg|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''50''' || 【양도끼】  [[에고 록|에고록  (エゴロック)]] || 11. 30. || [[https://youtu.be/KcmTbUpFzW0|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''51''' || 【양도끼】  [[Pink bitch club#s-2.3|떨어지는 보름달 (墜ちる満月 ✞ ~Chi no squi~)]] || 12. 28. || [[https://youtu.be/PMiCJ2bhLfw|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+||<tablebgcolor=#ffffff,#1c1d1f><rowbgcolor=#90E2E0,#90E2E0><rowcolor=#000,#000><tablewidth=100%><width=13%> '''날짜''' ||<width=79%> '''제목''' ||<width=8%> '''링크''' ||
+||<-3><bgcolor=#eaeaea> '''{{{#000 2016년}}}''' ||
+|| 1. 21. || 【양도끼 x 애지중지】 [[피해망상휴대여자(웃음)|피해망상휴대여자]] || [[https://youtu.be/nHLdu8MqZiU|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 2. 7. || 【양도끼 x Nerd】 [[울려퍼져라|울려퍼져라 (ヒビカセ)]] (한국어) || [[https://youtu.be/ENOKfSROEcc|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 2. 9. || 【양도끼】 [[누덕누덕 스타카토|누덕누덕 스타카토 (ツギハギスタッカート)]] || [[https://youtu.be/oMOVM0L0YSo|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 2. 17. || 【양도끼】 [[Stronger Than You/언더테일 패러디|Stronger Than You]] (한국어) || [[https://youtu.be/BTmfu0hqMw0|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 2. 20. || 【양도끼】 [[Stronger Than You/언더테일 패러디|Stronger Than You (Frisk 버전)]] (한국어) || [[https://youtu.be/uFbbMDGWuV0|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 3. 9. || 【양도끼】 [[고스트 룰|고스트 룰 (Ghost Rule)]] || [[https://youtu.be/ChggYnT8UCI|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 5. 4. || 【양도끼 x 고결】 [[뮤직 뮤직|Music Music]] || [[https://youtu.be/Ol6YyIV68FY|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 5. 13. || 【양도끼 x Nerd】 [[뇌내혁명 걸|뇌내혁명걸]] || [[https://youtu.be/yB8QDhVSF3M|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 5. 25. || 【양도끼 x 베츠】 [[PLAY(AKMU)#s-4.2.3|AKMU - 인공잔디]] || [[https://youtu.be/ki89lhPJhYI|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 6. 22. || 【양도끼】 [[나의 R|My R  (わたしのアール)]] || [[https://youtu.be/WLkR1ztSmUE|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 7. 11. || 【팀 OBNN】 [[HoneyWorks#s-5.3|Holy Flag (ホーリーフラッグ)]]【6人】 || [[https://youtu.be/jqyORg2pX_c|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 9. 7. || 【양도끼】 [[세계는 사랑에 빠져있어]] (한국어) || [[https://youtu.be/2_OYiymlcxI|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 9. 18. || 【양도끼 x 위로】 [[사춘기 上#s-3.1|AKMU - RE-BYE]] || [[https://youtu.be/C26jlhTfrzM|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 9. 21. || 【양도끼】 [[하츠네 미쿠의 소실|하츠네 미쿠의 소실 (初音ミクの消失)]] || [[https://youtu.be/NJqjz7BGFzQ|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 10. 30. || 【양도끼 x 고결】 (feat.베츠) [[Happy Halloween]] || [[https://youtu.be/eecISO3o3_A|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 11. 4. || 【양도끼】 [[生命線|생명선 (生命線)]] || [[https://youtu.be/UNPkxWTlne4|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 11. 19. || 【양도끼 x 위로】 [[난조멸렬 걸|난조멸렬걸  (乱躁滅裂ガール)]] || [[https://youtu.be/ckEabrDy6Fo|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 11. 20. || 【양도끼】 (feat.베츠) [[Sweet Devil]] || [[https://youtu.be/xBQR1AlK6Xc|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 12. 11. || 【양도끼】 (코바토 OST) [[코바토。#s-5.1.1|내일이 오는날 (あした徕る日)]] || [[https://youtu.be/7XX9e3bsivk|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+||<-3><bgcolor=#eaeaea> '''{{{#000 2017년}}}''' ||
+|| 1. 6. || 【양도끼 x 페겔】 [[사춘기 上#s-3.2|AKMU - 사람들이 움직이는 게]] || [[https://youtu.be/7oxI3lcCJdI|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 2. 1. || 【양도끼 x 유노】 [[なんでもないや|아무것도 아니야  (なんでもないや)]] || [[https://youtu.be/9LPkqjW06lg|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 2. 9. || 【양도끼 x 코가】 (영화 '원스' OST)  Falling Slowly || [[https://youtu.be/irQCd1L0Luo|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 3. 3. || 【양도끼】 Rabbit 🐰 || [[https://youtu.be/E2Q2w5I3NPo|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 6. 14. || 【양도끼】 Sunset march || [[https://youtu.be/2YPS1AhK91o|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 8. 3. || 【양도끼】 [[목소리(VOCALOID 오리지널 곡)|목소리 (声)]] || [[https://youtu.be/00lDtUr7su0|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+||<-3><bgcolor=#eaeaea> '''{{{#000 2018년}}}''' ||
+|| 1. 27. || 【양도끼】 [[토아(프로듀서)#s-2.1|코이아이 (こいあい)]] || [[https://youtu.be/IzUJ35llJTw|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 2. 15. || 【양도끼】 [[사랑해줘|사랑해줘 (アイシテ)]] || [[https://youtu.be/zch40hF7Hys|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 6. 20. || 【양도끼 x 위로】 [[오오에도 줄리아 나이트|오오에도 줄리아 나이트  (大江戸ジュリアナイト)]] || [[https://youtu.be/bt9GIupy6zA|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 8. 25. || 【양도끼】 [[HaTa#s-2.1|어제를 잘 살지 못한 우리들은 분명히 내일도 잘 살아갈 수 없어]] || [[https://youtu.be/iNLsNcfZVeo|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 10. 23. || 【양도끼 x 유노】 [[하트 아 라 모드|하트 아 라 모드 (ハートアラモード)]] || [[https://youtu.be/-25Tgg5Q8x4|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 10. 23. || 【양도끼】 [[No title]] || [[https://youtu.be/5bC1MTk1uxE|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+||<-3><bgcolor=#eaeaea> '''{{{#000 2019년}}}''' ||
+|| 1. 10. || 【양도끼】 [[BACK-ON#s-3.1|BACK-ON / DEPARTURE]] (한국어) || [[https://youtu.be/PmR-MR0GJ4s|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 8. 4. || 【양도끼 x 고결】 [[어서와 자파리 파크에|어서와, 자파리 파크에!]] (한국어) || [[https://youtu.be/6Nv-9BZS0cE|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 9. 25. || 【팀 ADGY】 [[롤 플레잉 게임|롤플레잉게임 (ロールプレイングゲーム)]] 【4人】 || [[https://youtu.be/abvcE-bYZpw|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 10. 6. || 【양도끼 x 위로】 [[SUMMER EPISODE#s-2.1|AKMU - 다이노소어 (DINOSAUR)]] || [[https://youtu.be/2wHhYQ1YpZk|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+||<-3><bgcolor=#eaeaea> '''{{{#000 2020년}}}''' ||
+|| 2. 21. || 【양도끼】  [[K.K.하우스|나비보벳따우]] || [[https://youtu.be/VluZM5G0S4M|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 3. 23. || 【양도끼 x Nerd】 [[부탁해 달링|부탁해 달링 (おねがいダーリン)]] || [[https://youtu.be/8K2ZfmfRXI0|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 3. 30. || 【팀 고양애】 [[벚꽃의 비|벚꽃의 비 (桜ノ雨)]] 【3人】 || [[https://youtu.be/BebyORnNqW8|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 4. 4. || 【양도끼 x 누키】 [[히토시즈쿠P#s-4|소녀인형이 꾼 꿈 (少女人形の見た夢 歌ってみた)]] || [[https://youtu.be/MY6qTzos9Yw|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 4. 12. || 【양도끼】 [[염라(달의하루)|염라]] || [[https://youtu.be/I_KDYD7dq3w|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 4. 18. || 【양도끼】 [[밀월 Un・Deux・Trois|밀월 Un・Deux・Trois  (蜜月アン・ドゥ・トロワ)]] || [[https://youtu.be/zEd9nW6oh-k|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+||<-3><bgcolor=#eaeaea> '''{{{#000 2021년}}}''' ||
+|| 9. 1. || 【양도끼】 제멋대로 공주님  (我儘姫) || [[https://youtu.be/UssSyeVT1h4|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 9. 10. || 【양도끼】 [[댄스 로봇 댄스|댄스 로봇 댄스  (ダンスロボットダンス)]] || [[https://youtu.be/eG5uOM94T-8|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 9. 20. || 【양도끼】  [[ALIEN|이수현 - ALIEN 👽]] || [[https://youtu.be/_iN6fUjFh5A|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 10. 1. || 【양도끼】  [[NEXT EPISODE#s-3.2|AKMU - 낙하 🍂]] || [[https://youtu.be/oajlrBCsmoY|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 10. 10. || 【양도끼 x 위로】  [[HAPPENING|AKMU - HAPPENING]] || [[https://youtu.be/eQX9daZ6ViY|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 10. 22. || 【양도끼】  [[Pink bitch club|PINK BITCH CLUB 💔]] || [[https://youtu.be/n8gL-bUK8Tk|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 11. 11. || 【양도끼 x 개쉬웡】  [[심해소녀|심해소녀  (深海少女)]] || [[https://youtu.be/5fizz8vlE3w|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 11. 20. || 【양도끼】  [[시네마(프로젝트 세카이 컬러풀 스테이지! feat.하츠네 미쿠)|시네마   (シネマ)]] || [[https://youtu.be/k7yLYPVJNqg|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 11. 30. || 【양도끼】  [[에고 록|에고록  (エゴロック)]] || [[https://youtu.be/KcmTbUpFzW0|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 12. 28. || 【양도끼】  [[Pink bitch club#s-2.3|떨어지는 보름달 (墜ちる満月 ✞ ~Chi no squi~)]] || [[https://youtu.be/PMiCJ2bhLfw|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+||<-3><bgcolor=#eaeaea> '''{{{#000 2022년}}}''' ||
+|| 12. 3. || 【양도끼】  [[토아(프로듀서)#s-2.1|허물   (ぬけがら)]] || [[https://youtu.be/dHEi3FXi6Gc|[[파일:유튜브 아이콘.svg|width=20]]]] ||
 }}}}}}}}} ||
 
-||<tablewidth=700><tablealign=center><tablebordercolor=#b4f0c3,#b4f0c3><tablebgcolor=#ffffff,#1c1d1f><bgcolor=#B4F0C3,#B4F0C3><color=#111> '''데뷔 이후 커버곡''' ||
+||<tablewidth=100%><tablealign=center><tablebordercolor=#90E2E0,#90E2E0><tablebgcolor=#ffffff,#1c1d1f><bgcolor=#90E2E0,#90E2E0><color=#111> '''데뷔 이후 커버곡''' ||
 ||<-3><^|1><height=32> {{{#!wiki style="margin: 0 -10px -5px"
 {{{#!folding [ 펼치기 · 접기 ]
 {{{#!wiki style="margin: -6px -1px -11px; word-break: keep-all"
-||<tablebgcolor=#ffffff,#1c1d1f><rowbgcolor=#b4f0c3,#b4f0c3><rowcolor=#000,#000><tablewidth=100%><width=11%> '''순서''' ||<width=69.5%> '''제목''' ||<width=11.5%> '''업로드''' ||<width=8%> '''링크''' ||
-||<-4><bgcolor=#eaeaea> '''{{{#000 2022년}}}''' ||
-|| '''01''' || 【양도끼】  [[토아(프로듀서)#s-2.1|허물   (ぬけがら)]] || 12. 3. || [[https://youtu.be/dHEi3FXi6Gc|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-||<-4><bgcolor=#eaeaea> '''{{{#000 2023년}}}''' ||
-|| '''02''' || [[잠깐나올래|RUSUK (해루석) - 잠깐나올래 불러보았다]] || 4. 3. || [[https://youtu.be/0AzoFdu0zRY|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''03''' || [[LOCKDOWN|이세계아이돌 (ISEGYE IDOL) - LOCKDOWN (락다운)]] || 7. 10. || [[https://youtu.be/UCmdaISKfeI|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''04''' || [[群青|YOASOBI - 군청「群青」]] 한국어 Cover By. 양도끼&유봄냥 || 8. 13. || [[https://youtu.be/ESXeobJ8nas|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''05''' || [[캐롤|Christmas Carol (메들리)]] Cover by 9호. 라마, 양도끼, 유봄냥 || 12. 18. || [[https://www.youtube.com/watch?v=mJssuw255Xo|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-||<-4><bgcolor=#eaeaea> '''{{{#000 2024년}}}''' ||
-|| '''06''' || [[FRAME (Press any key)]] - 양도끼 cover || 11. 15. || [[https://youtu.be/9sSuOTlTqDY|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-||<-4><bgcolor=#eaeaea> '''{{{#000 2025년}}}''' ||
-|| '''07''' || Astra Yao - Original Me / Cover By YangDoki || 3. 8. || [[https://youtu.be/fkplRmWCY6c|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''08''' || 이세계아이돌 - Be My Light Cover by 한결 X 양도끼 X 여르미 || 12. 8. || [[https://youtu.be/GQXVX5MtgUs|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-||<-4><bgcolor=#eaeaea> '''{{{#000 2026년}}}''' ||
-|| '''09''' || Hearts2Hearts(하츠투하츠) - RUDE! Cover by 한결 X 양도끼 X 여르미 X 마이골이 X 송밤 || 8. 10. || [[https://youtu.be/IuxfrGz3UMs|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''10''' || [청백가요대주2] ATEEZ - WONDERLAND 구슬요 X 양도끼 X 여르미 X 힌콕 COVER || 9. 8. || [[https://youtu.be/9nlSDtqcS-Q|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''11''' || BLACKPINK - 'Champion' COVER By.레드햄즈 레드라인 레드윙즈 || 10. 22. || [[https://youtu.be/pSeaEqO3WMg|[[파일:유튜브 아이콘.svg|width=20]]]] ||
-|| '''12''' || 마크로스 프론티어 OST 성간비행 Cover by. YangDoki || 11. 26. || [[https://youtu.be/e_cZLwupXZg|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+||<tablebgcolor=#ffffff,#1c1d1f><rowbgcolor=#90E2E0,#90E2E0><rowcolor=#000,#000><tablewidth=100%><width=13%> '''날짜''' ||<width=79%> '''제목''' ||<width=8%> '''링크''' ||
+||<-3><bgcolor=#eaeaea> '''{{{#000 2023년}}}''' ||
+|| 7. 10. || [[LOCKDOWN|이세계아이돌 (ISEGYE IDOL) - LOCKDOWN (락다운)]] || [[https://youtu.be/UCmdaISKfeI|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 8. 13. || [[群青|YOASOBI - 군청「群青」]] 한국어 Cover By. 양도끼&유봄냥 || [[https://youtu.be/ESXeobJ8nas|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 12. 5. || AKMU - 전쟁터 / Cover By YangDoki || [[https://youtu.be/4E4jKSQ-qQ8?si=SZzInSoDB0HszUAx|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 12. 5. || AKMU - 후라이의 꿈 / Cover By YangDoki || [[https://youtu.be/YQOOYSL3-LY?si=_Xth6r2H1-LJ3-pD|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 12. 16. || 멜로망스 / 부끄럼 cover  || [[https://youtu.be/Dxp3dMxLOQM?si=YdXRuglMHxGVDcSc|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 12. 18. || [[캐롤|Christmas Carol (메들리)]] Cover by 9호. 라마, 양도끼, 유봄냥 || [[https://www.youtube.com/watch?v=mJssuw255Xo|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 12. 21. || Mela! / Cover By YangDoki || [[https://youtu.be/Hculb_0ddTw?si=gw6mzg-cengE49Kf|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+||<-3><bgcolor=#eaeaea> '''{{{#000 2024년}}}''' ||
+|| 1. 7. || [[잠깐나올래|RUSUK (해루석) - 잠깐나올래 불러보았다]] || [[https://www.youtube.com/watch?v=qg3mBvGV0_Q|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 4. 17. || 만찬가 - 츠키 (tuki. - 晩餐歌) cover by 양도끼 || [[https://youtu.be/Uzk-zj8MTXI?si=6rGGjkvhcIFwsMkC|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 5. 29. || FINISH LINE | Cover By.양도끼 Feat.이오몽 || [[https://youtu.be/06r2qtj6qVY?si=pKLChASlt4kqJxlL|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 8. 21. || FINISH LINE - 양도끼, 마이곰이, 요나 (feat. 남궁혁) || [[https://youtu.be/_pTiiGA3y20?si=WrZ63UF0QPtILLy-|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 9. 17. || [구간단속3] FRAME Cover By.양도끼 +6key || [[https://youtu.be/BzmKYawoxHc?si=fD-5XyeVasIMTI7m|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 9. 18. || [구간단속3] LOGIN (로그인) Cover By.바이터&양도끼 || [[https://youtu.be/AJycl8ptUeo?si=lrSiKIowWaU9OO10|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 11. 15. || [[FRAME (Press any key)]] - 양도끼 cover || [[https://youtu.be/9sSuOTlTqDY|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+||<-3><bgcolor=#eaeaea> '''{{{#000 2025년}}}''' ||
+|| 1. 5. || 「10cm - 너에게 닿기를」- Cover by 한결 이오몽 앵보 향아치 양도끼 || [[https://youtu.be/uoNTs4akU5M?si=I35tK3hOYcuf-56J|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 2. 2. || 너의 일상에 웃음꽃을 피워주고 싶어 - Original Song By.YangDoki || [[https://youtu.be/HnLvf3Hvjhs?si=wy0I4Yhq3tSqKPni|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 3. 8. || Astra Yao - Original Me / Cover By YangDoki || [[https://youtu.be/fkplRmWCY6c?si=tbwy7NxkBit0pXx8|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 4. 17. || 아이♡스~크림! - cover by 양도끼 단츄 민결희 || [[https://youtu.be/fNyIQbO9z-U?si=7SywTfVMEcrYg6WX|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 12. 8. || 이세계아이돌 - Be My Light | Cover by 한결 X 양도끼 X 여르미 || [[https://youtu.be/GQXVX5MtgUs?si=dBlAIqIdjETiuu27|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+||<-3><bgcolor=#eaeaea> '''{{{#000 2026년}}}''' ||
+|| 1. 5. || ZICOxLilas ‘DUET’ || [[https://youtu.be/2nba5bUt9Ps?si=QE_jfrukDAnZcXcl|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 5. 27. || AKMU - 기쁨, 슬픔, 아름다운 마음 || [[https://youtu.be/Evw43ngTj7c?si=AyUs6MujcjhlroKn|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 5. 31. || 꺼내줘 だ・し・て - HALLO CEL || [[https://youtu.be/-pMNEUEDedg?si=F0ZtMaS7Cm9pi51M|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 8. 10. || Hearts2Hearts(하츠투하츠) - RUDE! - Cover by 한결 X 양도끼 X 여르미 X 마이곰이 X 송밤 || [[https://youtu.be/IuxfrGz3UMs?si=405Fn1e-oDLMzRzT|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 9. 8. || ATEEZ - WONDERLAND - 구슬요 X 양도끼 X 여르미 X 힌콕 COVER || [[https://youtu.be/9nlSDtqcS-Q?si=gNTCuKXwiKImkHTq|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 10. 22. || BLACKPINK - ‘Champion’ - COVER By.레드힐즈 레드라인 레드윙즈 || [[https://youtu.be/pSeaEqO3WMg?si=ilshycmlyhlHZU2k|[[파일:유튜브 아이콘.svg|width=20]]]] ||
+|| 11. 26. || 마크로스 프론티어 OST 성간비행 - 양도끼 cover || [[https://www.youtube.com/watch?v=e_cZLwupXZg|[[파일:유튜브 아이콘.svg|width=20]]]] ||
 }}}}}}}}} ||
-
 === 플레이한 게임 ===
 {{{#!folding [ 플레이한 게임 목록 ]
 ##장르 및 서사 등 방송인의 게임 평가가 있다면 적어주세요 (1~2줄 권장)
@@ -533,8 +549,10 @@ SOOP 방송국
  * 왁타버스 고멤 11차 면접에 불행을 먹는 귀신 컨셉인 '귀씬야'라는 이름으로 참가한 적이 있다. 1차 면접에서 1조의 첫 번째로 참가하면서 참가자들 중 제일 먼저 심사를 받았지만 결국 탈락하여 감옥에 들어갔고, 이후 감옥 구제도 받지 못하면서 1차 면접에서 탈락했다.[* 여담으로 패자부활전이 진행되어 패자부활전에 부르고 싶은 참가자들을 고교멤들이 언급할 때, [[RUSUK|해루석]]이 귀씬야를 언급하기도 했다. 다만 패자부활전이 진행되던 3일차 시점에서는 이미 정체를 밝힌 상황이라 해루석은 이 사실을 알고 아쉬워했다.] 이때 채팅창에서 자신과 동일인물이 아니냐는 의혹이 있었는데, 다음날 이른 오후에 방송을 켜서 본인이 아니라고 부정했다. 하지만 부정하면서도 너무나도 티가 났던 데다가, 방송 내내 해당 캐릭터를 언급하면서 심하게 부끄러워하고 창피해하는 모습 때문에 사실상 본인임이 확정. 마이곰이, 임재천, 단츄 등 양도끼의 지인 버튜버들도 해당 캐릭터의 말투를 따라 하는 등 놀려댔다. 캡틴 설리반 또한 오디션이 끝난 후 양도끼에게 디스코드로 고멤 오디션에 나왔냐는 질문을 던진 건 덤. [[https://youtu.be/OravWEcbAZg|#]] 이후 8월 8일 방송에서 해당 참가자가 본인이 맞음을 인정하고 오디션 후기를 풀었다. 이후에는 SOOP 구독티콘에 사용되거나, 할로윈 때 등장하는 등 사실상의 부캐로서 종종 사용되고 있다.
 
 == 둘러보기 ==
-||<tablealign=center><tablewidth=100%><tablebordercolor=#B4F0C3,#B4F0C3><tablebgcolor=#ffffff,#1c1d1f><rowbgcolor=#B4F0C3,#B4F0C3><color=#000> '''양도끼 관련 둘러보기 틀''' ||
+||<tablealign=center><tablewidth=100%><tablebordercolor=#90E2E0,#90E2E0><tablebgcolor=#ffffff,#1c1d1f><rowbgcolor=#90E2E0,#90E2E0><color=#000> '''양도끼 관련 둘러보기 틀''' ||
 || {{{#!folding [ 펼치기 · 접기 ]
+----
+[include(틀:스콘(기업))]
 ----
 [include(틀:2024 SOOP 스트리머 대상 수상자)]
 ----
@@ -559,8 +577,6 @@ SOOP 방송국
 [include(틀:맹든링/타요 길드)]
 ----
 [include(틀:RIVALS MATCH)]
-----
-[include(틀:스콘(기업))]
 ----
 [include(틀:버튜버 청백 가요대전 2 백팀)]
 ----
